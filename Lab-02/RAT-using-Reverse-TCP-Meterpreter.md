@@ -145,14 +145,14 @@ This maps cleanly onto the generic **Cyber Kill Chain**
 phases:
 
 | Kill Chain phase                        | Lab equivalent                               |
-| --------------------------------------- | -------------------------------------------- | ------------------------------------------------------------------ |
-| Weaponization                           | Payload creation                             | T1587 – Develop Capabilities                                       |
-| Delivery                                | Hosting on a web server + luring the victim  | T1189 – Drive-by Compromise                                        |
-| Exploitation / Execution                | Victim runs the executable                   | T1204 – User Execution                                             |
-| Defense Evasion                         | Disabling local protections before execution | T1562 – Impair Defenses                                            |
-| Command & Control                       | Reverse TCP session to attacker              | T1071 / T1095 – C2 over application/non-application layer protocol |
-| Discovery / Collection                  | Listing files, directories                   | T1083 – File and Directory Discovery                               |
-| Defense Evasion (persistence of access) | Migrating into a trusted process             | T1055 – Process Injection                                          |
+| --------------------------------------- | -------------------------------------------- |
+| Weaponization                           | Payload creation                             |
+| Delivery                                | Hosting on a web server + luring the victim  |
+| Exploitation / Execution                | Victim runs the executable                   |
+| Defense Evasion                         | Disabling local protections before execution |
+| Command & Control                       | Reverse TCP session to attacker              |
+| Discovery / Collection                  | Listing files, directories                   |
+| Defense Evasion (persistence of access) | Migrating into a trusted process             |
 
 ---
 
